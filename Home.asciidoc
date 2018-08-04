@@ -2,6 +2,6 @@ Welcome to the https://github.com/Cristie/VisualStudio[VisualStudio] Wiki.
 
 https://github.com/Cristie[Cristie on GitHub]
 
-https://gist.github.com/Cristie[Cristie's gists]
+https://gist.github.com/Cristie[Cristie on gists]
 
 Copyright(c)Christine Sindelar. All Rights Reserved.
